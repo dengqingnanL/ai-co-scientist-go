@@ -1,0 +1,13 @@
+# 编译产物
+/coscientist
+*.exe
+
+# 运行时 context memory / 演示 state
+state.json
+state-*.json
+*.json
+
+# Go 测试与覆盖率
+*.test
+*.out
+coverage.txt
